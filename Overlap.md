@@ -21,6 +21,7 @@ Quark = "Up"
  ElecCharge         =         2
 Quark               =         "Down"
  Degeneracy         =         1
+ Discretiz          =         RootStag           /* <<<<< Kind of fermion */
  Mass               =         0.001400
  ElecCharge         =         -1
 Quark               =         "Strange"

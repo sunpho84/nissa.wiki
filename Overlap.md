@@ -13,28 +13,28 @@ Geometry
 
 Theory
  GaugeAction        =         Wilson 
- Beta          =         3.85
-TopoPotential   =       None
+ Beta               =         3.85
+TopoPotential       =         None
 Quark = "Up"
- Degeneracy =            1
- Mass        =           00.001400 /* at physical point ms/ml=~28.15 according to crucs */
- ElecCharge     =        2
-Quark = "Down"
- Degeneracy =            1
- Mass        =           00.001400
- ElecCharge   =          -1
-Quark = "Strange"
- Degeneracy      =       1
- Mass              =     00.0394
- ElecCharge      =       -1
+ Degeneracy         =         1
+ Mass               =         0.001400 /* at physical point ms/ml=~28.15 according to crucs */
+ ElecCharge         =         2
+Quark               =         "Down"
+ Degeneracy         =         1
+ Mass               =         0.001400
+ ElecCharge         =         -1
+Quark               =         "Strange"
+ Degeneracy         =         1
+ Mass               =         0.0394
+ ElecCharge         =         -1
 Stout
- NLevels  =       2               /* number of stouting level*/
- Rho       =        0.15            /* strength of the stouting */
+ NLevels            =         2               /* number of stouting level*/
+ Rho                =         0.15            /* strength of the stouting */
 
 /* ////// Gauge and Topo Measures //////// */
 
 Evolution
- NTrajTot     =          800              /* number of traj per run */
+ NTrajTot           =          800              /* number of traj per run */
  SkipMetro    =     30              /* skip the Metropolis test for the first trajectory */
  TrajLength      =    0               /* traj length in unit of MD time */
  NSteps          =     1              /* number of steps */

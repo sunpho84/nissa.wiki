@@ -135,7 +135,7 @@ my_new_meas_par1: TK_MY_NEW_MEAS_PAR1 '=' int_numb {$$=$3;};
 
 my_new_meas_par2: TK_MY_NEW_MEAS_PAR1 '=' double_numb {$$=$3;};
 ```
-# Tokenizer.lpp
+# tokenizer.lpp
 
 Add the rule to detect the command to measure:
 

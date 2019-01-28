@@ -26,5 +26,7 @@ mpirun -n $SLURM_NTASKS  $HOME/programs/build/bin/PUT_HERE_PROGRAM_NAME PUT_HERE
 ```
 
 Submit with `sbatch scr.sh`
+
 Delete the job with `scancel scr.sh`
+
 Check the jobs with `squeue -u $USER`

@@ -25,8 +25,8 @@ rm -fr stop restart
 mpirun -n $SLURM_NTASKS  $HOME/programs/build/bin/PUT_HERE_PROGRAM_NAME PUT_HERE_PARAMETERS (e.g. input)
 ```
 
-Submit with `sbatch scr.sh`
+- Submit with `sbatch scr.sh`
 
-Delete the job with `scancel scr.sh`
+- Delete the job with `scancel scr.sh`
 
-Check the jobs with `squeue -u $USER`
+- Check the jobs with `squeue -u $USER`

@@ -6,6 +6,21 @@ Add parpack library
 export LD_LIBRARY_PATH=/marconi/home/userexternal/fsanfili/lib:/marconi/home/userexternal/fsanfili/programs/arpack-ng/install/lib:$LD_LIBRARY_PATH
 ```
 
+Add some modules, possibly not all of these
+
+```
+module load profile/advanced
+module load autoload
+module load intel/pe-xe-2018--binary 
+module load intelmpi/2018--binary 
+module load gnu
+module load fftw/3.3.7--intelmpi--2018--binary
+module load cmake
+module load mkl/2017--binary ##boooh
+module load blas/3.8.0--intel--pe-xe-2018--binary
+module load gsl/2.5--intel--pe-xe-2018--binary
+```
+
 ```
 mkdir -p programs
 cd programs

@@ -16,7 +16,7 @@ module load intelmpi/2018--binary
 module load gnu
 module load fftw/3.3.7--intelmpi--2018--binary
 module load cmake
-module load mkl/2017--binary ##boooh
+module load mkl/2017--binary # or 2018?
 module load blas/3.8.0--intel--pe-xe-2018--binary
 module load gsl/2.5--intel--pe-xe-2018--binary
 ```

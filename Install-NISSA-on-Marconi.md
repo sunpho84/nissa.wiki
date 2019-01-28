@@ -3,7 +3,7 @@ For SKL, using my DD build
 Add parpack library
 
 ```
-export LD_LIBRARY_PATH=~/programs/arpack-ng/install/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=/marconi/home/userexternal/fsanfili/lib:/marconi/home/userexternal/fsanfili/programs/arpack-ng/install/lib:$LD_LIBRARY_PATH
 ```
 
 ```

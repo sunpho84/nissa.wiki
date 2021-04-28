@@ -1,0 +1,1 @@
+clang++ -xcuda input.cpp -o OUTPUT --std=c++17 --cuda-gpu-arch=sm_70 -L/usr/local/cuda-11.2/targets/x86_64-linux/lib/ -lcudart_static -ldl -lrt -pthread -Wno-unknown-cuda-version
